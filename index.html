@@ -1,0 +1,188 @@
+<!DOCTYPE html> <!-- Khai báo trang HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- Hỗ trợ hiển thị tiếng Việt -->
+    <title>Academics - Home</title> <!-- Tiêu đề trang -->
+
+    <link rel="stylesheet" href="header.css"> <!-- File CSS cho header -->
+    <link rel="stylesheet" href="main.css">   <!-- File CSS cho nội dung -->
+</head>
+
+<body>
+
+<!-- ==================== HEADER ==================== -->
+<header> <!-- Khu vực header -->
+    <h2>
+        <!-- Logo kế bên chữ ACADEMICS -->
+        <img src="logo.png" alt="Logo" style="width:40px; vertical-align:middle; margin-right:8px; border-radius: 50%;"> 
+        ACADEMICS
+    </h2>
+
+    <nav> <!-- Menu chính -->
+        <ul>
+            <li><a href="#">Home</a></li> <!-- Mục menu -->
+            <li><a href="#">Pages</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Research</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <button class="apply-btn">APPLY NOW</button> <!-- Nút đăng ký -->
+</header>
+
+<!-- ==================== BANNER ==================== -->
+<section class="banner"> <!-- Banner lớn trên cùng -->
+    <h1>Best Education Into PHP</h1> <!-- Tiêu đề banner -->
+    <p>Providing high-quality learning experience for students worldwide</p> <!-- Mô tả banner -->
+
+    <button class="start-btn">START A COURSE</button> <!-- Nút bắt đầu -->
+
+    <div class="banner-boxes"> <!-- 3 box nằm ngang dưới banner -->
+        <!-- Box 1 -->
+        <div class="box">
+            <div class="content">
+                <h3>Scholarship Facility</h3> <!-- Tiêu đề box -->
+                <p>We provide financial support to deserving students</p> <!-- Mô tả box -->
+            </div>
+            <img src="logo1.jpg" alt="logo1"> <!-- Logo bên phải box -->
+        </div>
+
+        <!-- Box 2 -->
+        <div class="box">
+            <div class="content">
+                <h3>Skilled Lecturers</h3>
+                <p>Our faculty are highly experienced in their fields</p>
+            </div>
+            <img src="logo2.png" alt="logo2">
+        </div>
+
+        <!-- Box 3 -->
+        <div class="box">
+            <div class="content">
+                <h3>Book Library & Store</h3>
+                <p>Access thousands of books and resources anytime</p>
+            </div>
+            <img src="logo3.png" alt="logo3">
+        </div>
+    </div>
+</section>
+
+<!-- ==================== MAIN ==================== -->
+<main> <!-- Khu vực nội dung chính -->
+
+    <h2>Our Main Courses</h2> <!-- Tiêu đề phần khóa học -->
+
+    <div class="dskhoahoc"> <!-- Danh sách khóa học (grid 3 cột) -->
+
+        <!-- ====== Khóa học 1 ====== -->
+        <div class="muckhoahoc">
+            <img src="k1.png" alt="course image"> <!-- Ảnh khóa học -->
+            <h3>Electrical Engineering</h3> <!-- Tên khóa học -->
+            <p>Study circuits, electricity, power machines & automation.</p> <!-- Mô tả -->
+            <button class="apply2">Apply Now</button> <!-- Nút đăng ký -->
+        </div>
+
+        <!-- ====== Khóa học 2 ====== -->
+        <div class="muckhoahoc">
+            <img src="k2.png" alt="">
+            <h3>Information Technology</h3>
+            <p>Learn coding, network systems, software design and AI.</p>
+            <button class="apply2">Apply Now</button>
+        </div>
+
+        <!-- ====== Khóa học 3 ====== -->
+        <div class="muckhoahoc">
+            <img src="k3.png" alt="">
+            <h3>Business Management</h3>
+            <p>Master finance, marketing, HR and business planning.</p>
+            <button class="apply2">Apply Now</button>
+        </div>
+
+        <!-- ====== Khóa học 4 ====== -->
+        <div class="muckhoahoc">
+            <img src="k4.png" alt="">
+            <h3>Chemistry Science</h3>
+            <p>Explore chemical reactions, lab techniques and analysis.</p>
+            <button class="apply2">Apply Now</button>
+        </div>
+
+        <!-- ====== Khóa học 5 ====== -->
+        <div class="muckhoahoc">
+            <img src="k5.png" alt="">
+            <h3>Medical Science</h3>
+            <p>Study human body, diagnosis, health and medicine basics.</p>
+            <button class="apply2">Apply Now</button>
+        </div>
+
+        <!-- ====== Khóa học 6 ====== -->
+        <div class="muckhoahoc">
+            <img src="k6.png" alt="">
+            <h3>Architectural Design</h3>
+            <p>Learn design principles, planning and modern structures.</p>
+            <button class="apply2">Apply Now</button>
+        </div>
+
+    </div>
+
+    <!-- ==================== GIẢNG VIÊN ==================== -->
+    <h2>Our Skilled Lecturers</h2> <!-- Tiêu đề phần giảng viên -->
+
+    <div class="dsgiangvien"> <!-- Danh sách giảng viên (grid 4 cột) -->
+
+        <div class="giangvien"> <!-- Giảng viên 1 -->
+            <img src="gv1.png" alt="">
+            <h3>Rosy Janner</h3> <!-- Tên giảng viên -->
+            <p>Senior Finance Lecturer</p> <!-- Chức danh -->
+            <!-- Vùng icon liên lạc trong từng ô giảng viên -->
+            <div class="contact-box">
+                <img src="phone.png" alt="Phone"> <!-- Icon điện thoại -->
+                <img src="email.png" alt="Email"> <!-- Icon email -->
+                <img src="fb.png" alt="Facebook"> <!-- Icon Facebook -->
+                <img src="location.png" alt="Location"> <!-- Icon địa điểm -->
+            </div>
+        </div>
+
+        <div class="giangvien"> <!-- Giảng viên 2 -->
+            <img src="gv2.png" alt="">
+            <h3>Michael Dorne</h3>
+            <p>IT Software Lecturer</p>
+            <div class="contact-box">
+                <img src="phone.png" alt="Phone">
+                <img src="email.png" alt="Email">
+                <img src="fb.png" alt="Facebook">
+                <img src="location.png" alt="Location">
+            </div>
+        </div>
+
+        <div class="giangvien"> <!-- Giảng viên 3 -->
+            <img src="gv3.png" alt="">
+            <h3>Sophia Liston</h3>
+            <p>Medical Instructor</p>
+            <div class="contact-box">
+                <img src="phone.png" alt="Phone">
+                <img src="email.png" alt="Email">
+                <img src="fb.png" alt="Facebook">
+                <img src="location.png" alt="Location">
+            </div>
+        </div>
+
+        <div class="giangvien"> <!-- Giảng viên 4 -->
+            <img src="gv4.png" alt="">
+            <h3>James Carter</h3>
+            <p>Architecture Specialist</p>
+            <div class="contact-box">
+                <img src="phone.png" alt="Phone">
+                <img src="email.png" alt="Email">
+                <img src="fb.png" alt="Facebook">
+                <img src="location.png" alt="Location">
+            </div>
+        </div>
+
+    </div>
+</main>
+
+</body>
+</html>

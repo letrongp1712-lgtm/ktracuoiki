@@ -1,0 +1,172 @@
+/* ==================== RESET MẶC ĐỊNH ==================== */
+* { 
+    margin: 0; /* Xóa margin mặc định của tất cả các thẻ */
+    padding: 0; /* Xóa padding mặc định của tất cả các thẻ */
+    box-sizing: border-box; /* Để width và height tính cả padding và border */
+}
+
+/* ==================== HEADER ==================== */
+header {
+    width: 100%; /* Full chiều ngang màn hình */
+    background: #0a2a66; /* Nền màu xanh đậm */
+    color: white; /* Màu chữ trắng */
+    padding: 15px 40px; /* Khoảng trong: trên/dưới 15px, trái/phải 40px */
+    display: flex; /* Sử dụng Flexbox để xếp logo, menu, nút */
+    align-items: center; /* Căn giữa các phần tử theo chiều dọc */
+    justify-content: space-between; /* Đẩy các phần tử ra 2 bên */
+}
+
+.logo {
+    font-size: 22px; /* Kích thước chữ lớn hơn bình thường */
+    font-weight: bold; /* Chữ đậm */
+}
+
+/* ==================== MENU ==================== */
+nav ul {
+    display: flex; /* Menu nằm ngang */
+    list-style: none; /* Xóa dấu chấm trước li */
+}
+
+nav ul li {
+    margin: 0 40px; /* Khoảng cách 2 bên giữa các mục menu */
+}
+
+nav ul li a {
+    color: white; /* Màu chữ trắng mặc định */
+    text-decoration: none; /* Xóa gạch chân */
+    font-weight: bold; /* Chữ đậm */
+    font-size: 17px; /* Kích thước chữ */
+    transition: all 0.3s ease; /* Hiệu ứng chuyển động mềm khi hover */
+}
+
+/* HOVER CHO MENU */
+nav ul li a:hover {
+    color: #ffcc00; /* Màu chữ vàng khi hover */
+    transform: scale(1.1); /* Phóng to 10% khi hover */
+}
+
+/* ==================== NÚT APPLY ==================== */
+.apply-btn {
+    background: #ffcc00; /* Nền vàng mặc định */
+    border: none; /* Xóa viền */
+    padding: 10px 20px; /* Khoảng trong nút */
+    font-weight: bold; /* Chữ đậm */
+    cursor: pointer; /* Hiển thị hình bàn tay khi hover */
+    color: black; /* Màu chữ đen */
+    border-radius: 4px; /* Bo góc nhẹ */
+    transition: all 0.3s ease; /* Hiệu ứng mềm mại khi hover */
+}
+
+/* HOVER NÚT APPLY */
+.apply-btn:hover {
+    background: #ffd633; /* Nền sáng hơn khi hover */
+    transform: scale(1.05); /* Phóng to nhẹ khi hover */
+}
+
+/* ==================== BANNER ==================== */
+.banner {
+    width: 100%; /* Banner rộng full màn hình */
+    height: 500px; /* Chiều cao banner */
+    background: url("nen.jpg") center/cover; /* Chèn ảnh nền, căn giữa, cover toàn bộ */
+    text-align: center; /* Căn giữa chữ */
+    padding-top: 80px; /* Khoảng cách nội dung xuống dưới */
+    color: white; /* Màu chữ trắng */
+    position: relative; /* Để tạo lớp mờ bằng pseudo-element */
+}
+.banner h1 {
+    font-size: 48px; /* Kích thước chữ lớn */
+    font-weight: bold; /* Chữ đậm */
+}
+
+/* ======= LÀM MỜ ẢNH NỀN BANNER ======= */
+.banner::before {
+    content: ""; /* Tạo lớp giả trên banner */
+    position: absolute; /* Đặt chính xác trên banner */
+    top: 0; /* Căn trên */
+    left: 0; /* Căn trái */
+    width: 100%; /* Trùm toàn bộ chiều ngang */
+    height: 100%; /* Trùm toàn bộ chiều cao */
+    background: rgba(0, 0, 0, 0.30); /* Lớp đen mờ trong suốt */
+}
+
+/* ======= GIỮ CHỮ NẰM TRÊN ======= */
+.banner * {
+    position: relative; /* Đặt nội dung nằm trên lớp mờ */
+}
+
+/* NÚT START */
+.start-btn {
+    margin-top: 30px; /* Khoảng cách trên */
+    padding: 12px 30px; /* Khoảng trong nút */
+    background: #0a2a66; /* Nền màu xanh đậm */
+    border: none; /* Xóa viền */
+    color: white; /* Màu chữ trắng */
+    font-weight: bold; /* Chữ đậm */
+    cursor: pointer; /* Hiển thị hình bàn tay khi hover */
+    transition: all 0.3s ease; /* Hiệu ứng hover mềm mại */
+}
+
+.start-btn:hover {
+    background: #3366ff; /* Nền khi hover */
+    transform: scale(1.05); /* Phóng to khi hover */
+}
+
+/* ==================== BANNER BOXES ==================== */
+.banner-boxes {
+    display: flex; /* 3 box nằm ngang */
+    justify-content: center; /* Căn giữa 3 box */
+    gap: 0; /* Không khoảng cách, các box dính liền nhau */
+    position: absolute; /* Đặt tuyệt đối trong banner */
+    bottom: 0; /* Nằm sát đáy banner */
+    left: 50%; /* Căn giữa ngang */
+    transform: translateX(-50%); /* Căn giữa chính xác */
+    width: auto;
+    color: white; /* Màu chữ trắng */
+}
+
+/* ==================== MỖI BOX ==================== */
+.banner-boxes .box {
+    display: flex; /* Nội dung và logo nằm ngang */
+    flex-direction: row; /* Nội dung trái, logo phải */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    justify-content: space-between; /* Cách đều nội dung và logo */
+    width: 300px; /* Chiều rộng cố định */
+    padding: 20px; /* Khoảng trong box */
+    background: #0a2a66; /* Nền màu xanh */
+    transition: 0.3s; /* Hiệu ứng mềm mại khi hover */
+}
+
+/* Box hover */
+.banner-boxes .box:hover {
+    background-color: rgba(255, 165, 0, 0.7); /* Nền cam trong suốt khi hover */
+}
+
+/* Nội dung bên trái */
+.banner-boxes .box .content {
+    text-align: left; /* Căn trái nội dung */
+}
+
+/* Tiêu đề box */
+.banner-boxes .box .content h3 {
+    font-size: 18px; /* Kích thước chữ tiêu đề */
+    margin-bottom: 8px; /* Khoảng cách dưới tiêu đề */
+}
+
+/* Mô tả box */
+.banner-boxes .box .content p {
+    font-size: 14px; /* Kích thước chữ mô tả */
+}
+
+/* Logo tròn bên phải */
+.banner-boxes .box img {
+    width: 60px; /* Chiều rộng logo */
+    height: 60px; /* Chiều cao logo */
+    border-radius: 50%; /* Bo tròn thành hình tròn */
+    object-fit: cover; /* Cắt ảnh vừa với khung */
+}
+
+/* Box thứ 2 có viền trái phải */
+.banner-boxes .box:nth-child(2) {
+    border-left: 2px solid rgba(255, 255, 255, 0.5); /* Viền trái mờ */
+    border-right: 2px solid rgba(255, 255, 255, 0.5); /* Viền phải mờ */
+}

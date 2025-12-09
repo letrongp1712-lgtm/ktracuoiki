@@ -1,0 +1,122 @@
+<!DOCTYPE html> <!-- Khai báo HTML5 -->
+<html lang="vi"> <!-- Khai báo dùng tiếng Việt -->
+<head>
+    <meta charset="UTF-8"> <!-- Hỗ trợ tiếng Việt -->
+    <title>Gallery</title> <!-- Tiêu đề trên tab -->
+
+    <style>
+        /* RESET khoảng trống mặc định của trình duyệt */
+        * {
+            margin: 0;  /* Xóa margin */
+            padding: 0; /* Xóa padding */
+        }
+
+        /* Font và nền trang */
+        body {
+            font-family: Arial;        /* Font dễ đọc */
+            background-color: #f2f2f2; /* Nền xám nhạt */
+        }
+
+        /* PHẦN HEADER */
+        header {
+            background-color: #003366; /* Nền xanh đậm */
+            color: white;              /* Màu chữ trắng */
+            text-align: center;        /* Căn giữa */
+            padding: 15px;             /* Khoảng cách bên trong */
+        }
+
+        /* MENU */
+        nav ul {
+            list-style: none;          /* Bỏ dấu chấm */
+        }
+
+        nav li {
+            display: inline-block;     /* Dàn menu thành hàng ngang */
+            margin: 0 20px;            /* Khoảng cách 2 bên */
+        }
+
+        nav a {
+            text-decoration: none;     /* Bỏ gạch chân */
+            color: white;              /* Chữ trắng */
+            font-weight: bold;         /* Đậm */
+        }
+
+        nav a:hover {
+            color: yellow;             /* Đổi màu vàng khi rê chuột */
+        }
+
+        /* KHUNG GALLERY CHỨA CÁC ẢNH */
+        .gallery {
+            width: 80%;                /* Chiếm 80% trang */
+            margin: 30px auto;         /* Canh giữa */
+            text-align: center;        /* Căn giữa chữ */
+        }
+
+        /* ẢNH TRONG GALLERY */
+        .item {
+            display: inline-block;     /* Hiển thị các item cạnh nhau */
+            width: 250px;              /* Độ rộng mỗi ô */
+            background-color: white;   /* Nền trắng */
+            padding: 10px;             /* Khoảng cách bên trong */
+            margin: 10px;              /* Khoảng cách giữa các ô */
+            border: 1px solid #ccc;    /* Viền xám */
+            border-radius: 8px;        /* Bo góc */
+        }
+
+        /* ẢNH */
+        .item img {
+            width: 100%;               /* Ảnh đầy ô */
+            height: 160px;             /* Chiều cao đều nhau */
+            object-fit: cover;         /* Cắt ảnh vừa khung */
+            border-radius: 5px;        /* Bo góc */
+        }
+
+        /* CHỮ MÔ TẢ */
+        .item p {
+            margin-top: 8px;           /* Tạo khoảng cách */
+            font-weight: bold;         /* Chữ đậm */
+        }
+
+        /* HIỆU ỨNG HOVER ĐỔI MÀU Ô */
+        .item:hover {
+            background-color: #d6eaff; /* Đổi nền xanh nhạt */
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- PHẦN HEADER -->
+<header>
+    <h2>Gallery</h2> <!-- Tiêu đề lớn -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>    <!-- Link về Home -->
+            <li><a href="gallery.html">Gallery</a></li> <!-- Link Gallery -->
+        </ul>
+    </nav>
+</header>
+
+<!-- KHUNG CHỨA CÁC HÌNH -->
+<div class="gallery">
+
+    <div class="item">
+        <img src="gallery1.jpg" alt="Campus Life">
+        <p>Campus Life</p>
+    </div>
+
+    <div class="item">
+        <img src="gallery2.jpg" alt="Science Lab">
+        <p>Science Lab</p>
+    </div>
+
+    <div class="item">
+        <img src="gallery3.jpg" alt="Student Projects">
+        <p>Student Projects</p>
+    </div>
+
+</div>
+
+</body>
+</html>

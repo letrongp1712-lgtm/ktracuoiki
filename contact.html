@@ -1,0 +1,130 @@
+<!DOCTYPE html> <!-- Khai báo tài liệu HTML5 -->
+<html lang="vi"> <!-- Ngôn ngữ tiếng Việt -->
+<head>
+    <meta charset="UTF-8"> <!-- Hỗ trợ hiển thị tiếng Việt -->
+    <title>Contact</title> <!-- Tiêu đề trang hiển thị trên tab -->
+
+    <style>
+        /* XÓA KHOẢNG CÁCH MẶC ĐỊNH CỦA TRÌNH DUYỆT */
+        * {
+            margin: 0;   /* Xóa margin */
+            padding: 0;  /* Xóa padding */
+        }
+
+        /* NỀN TOÀN TRANG */
+        body {
+            font-family: Arial; /* Font chữ dễ đọc */
+            background-color: #f2f2f2; /* Nền xám nhạt */
+        }
+
+        /* PHẦN HEADER */
+        header {
+            background-color: #003366; /* Nền xanh đậm */
+            color: white;               /* Chữ màu trắng */
+            text-align: center;         /* Canh giữa */
+            padding: 15px;              /* Tạo khoảng cách */
+        }
+
+        /* MENU */
+        nav ul {
+            list-style: none;          /* Bỏ dấu chấm */
+        }
+
+        nav li {
+            display: inline-block;     /* Dàn menu thành hàng ngang */
+            margin: 0 20px;            /* Khoảng cách 2 bên */
+        }
+
+        nav a {
+            text-decoration: none;     /* Bỏ gạch chân */
+            color: white;              /* Chữ trắng */
+            font-weight: bold;         /* Đậm */
+        }
+
+        nav a:hover {
+            color: yellow;             /* Đổi màu vàng khi rê chuột */
+        }
+
+        /* KHUNG FORM LIÊN HỆ */
+        .contact {
+            width: 60%;                /* Form chiếm 60% màn hình */
+            margin: 30px auto;         /* Căn giữa form */
+            background-color: white;   /* Nền trắng */
+            padding: 20px;             /* Khoảng cách bên trong */
+            border: 1px solid #ccc;    /* Viền xám */
+            border-radius: 8px;        /* Bo góc nhẹ */
+        }
+
+        .contact h2 {
+            text-align: center;        /* Canh giữa tiêu đề */
+            margin-bottom: 15px;       /* Tạo khoảng cách dưới */
+        }
+
+        /* NHÃN LABEL */
+        label {
+            display: block;            /* Xuống dòng */
+            margin-bottom: 5px;        /* Cách chữ phía dưới */
+            font-weight: bold;         /* Đậm hơn để dễ nhìn */
+        }
+
+        /* Ô NHẬP */
+        input, textarea {
+            width: 100%;               /* Chiếm toàn chiều ngang khung */
+            padding: 10px;             /* Khoảng cách bên trong */
+            margin-bottom: 15px;       /* Khoảng cách dưới */
+            border: 1px solid #ccc;    /* Viền xám */
+            border-radius: 5px;        /* Bo góc */
+            font-size: 16px;           /* Chữ kích thước dễ nhìn */
+        }
+
+        /* NÚT GỬI */
+        button {
+            display: block;            /* Xuống dòng riêng */
+            width: 100%;               /* Chiếm 100% chiều ngang */
+            padding: 10px;             /* Khoảng cách */
+            background-color: red;     /* Màu đỏ */
+            color: white;              /* Chữ màu trắng */
+            border: none;              /* Bỏ viền */
+            border-radius: 5px;        /* Bo góc */
+            cursor: pointer;           /* Đổi con trỏ khi hover */
+        }
+
+        /* ĐỔI MÀU NÚT KHI RÊ CHUỘT */
+        button:hover {
+            background-color: blue;    /* Đổi sang màu xanh */
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- PHẦN HEADER -->
+<header>
+    <h2>Contact Us</h2> <!-- Tiêu đề -->
+    <nav>               <!-- Menu -->
+        <ul>
+            <li><a href="index.html">Home</a></li> <!-- Link về trang chính -->
+            <li><a href="contact.html">Contact</a></li> <!-- Trang hiện tại -->
+        </ul>
+    </nav>
+</header>
+
+<!-- FORM LIÊN HỆ -->
+<div class="contact">
+
+    <h2>Send Us A Message</h2> <!-- Tiêu đề nhỏ hơn -->
+
+    <label>Your Name</label> <!-- Tên -->
+    <input type="text" placeholder="Enter your name">
+
+    <label>Your Email</label> <!-- Email -->
+    <input type="email" placeholder="Enter your email">
+
+    <label>Your Message</label> <!-- Tin nhắn -->
+    <textarea rows="5" placeholder="Your message here"></textarea>
+
+    <button>Send</button> <!-- Nút gửi -->
+</div>
+
+</body>
+</html>

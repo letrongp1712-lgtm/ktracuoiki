@@ -1,0 +1,95 @@
+main {
+    width: 90%; /* Chiều rộng 90% màn hình */
+    margin: 40px auto; /* Căn giữa, cách trên dưới 40px */
+    font-family: Arial, sans-serif; /* Font chữ Arial hoặc sans-serif */
+}
+
+main h2 {
+    margin: 20px 0; /* Khoảng cách trên dưới 20px */
+    font-size: 26px; /* Kích thước chữ 26px */
+}
+
+.dskhoahoc {
+    display: grid; /* Sử dụng grid để xếp các phần tử */
+    grid-template-columns: repeat(3, 1fr); /* Chia thành 3 cột bằng nhau */
+    gap: 25px; /* Khoảng cách giữa các ô 25px */
+}
+
+.muckhoahoc {
+    background: white; /* Nền trắng */
+    border: 1px solid #ddd; /* Viền xám nhạt */
+    padding: 15px; /* Khoảng trong 15px */
+    border-radius: 4px; /* Bo góc 4px */
+}
+
+.muckhoahoc img {
+    width: 100%; /* Ảnh full width */
+    height: 150px; /* Chiều cao cố định 150px */
+    object-fit: cover; /* Cắt ảnh vừa khung, giữ tỷ lệ */
+    border-radius: 4px; /* Bo góc 4px */
+}
+
+.muckhoahoc h3 {
+    margin: 10px 0; /* Khoảng cách trên dưới 10px */
+}
+
+.muckhoahoc p {
+    margin-bottom: 15px; /* Khoảng cách dưới 15px */
+}
+
+.apply2 {
+    background: #ff3300; /* Nền đỏ cam */
+    padding: 8px 15px; /* Khoảng trong: trên/dưới 8px, trái/phải 15px */
+    color: white; /* Chữ trắng */
+    border: none; /* Không viền */
+    border-radius: 3px; /* Bo góc 3px */
+    cursor: pointer; /* Hiển thị bàn tay khi hover */
+}
+
+.dsgiangvien {
+    display: grid; /* Sử dụng grid */
+    grid-template-columns: repeat(4, 1fr); /* 4 cột bằng nhau */
+    gap: 25px; /* Khoảng cách giữa các ô */
+    margin-top: 30px; /* Khoảng cách trên 30px */
+}
+
+.giangvien {
+    background: white; /* Nền trắng */
+    padding: 15px; /* Khoảng trong 15px */
+    border: 1px solid #ddd; /* Viền xám nhạt */
+    text-align: center; /* Chữ căn giữa */
+    border-radius: 4px; /* Bo góc 4px */
+}
+
+.giangvien img {
+    width: 50%; /* Ảnh full width */
+    height: 180px; /* Chiều cao 180px */
+    object-fit: cover; /* Cắt ảnh vừa khung, giữ tỷ lệ */
+    border-radius: 4px; /* Bo góc 4px */
+}
+
+.giangvien h3 {
+    margin: 10px 0 5px; /* Khoảng cách trên 10px, dưới 5px */
+}
+
+/* ==================== ICON LIÊN LẠC TRONG MỖI GIẢNG VIÊN ==================== */
+.contact-box {
+    display: flex; /* Xếp 4 icon nằm ngang */
+    justify-content: center; /* Căn giữa hàng */
+    gap: 12px; /* Khoảng cách giữa các icon 12px */
+    margin-top: 12px; /* Khoảng cách trên 12px */
+}
+
+/* Icon liên lạc */
+.contact-box img {
+    width: 32px; /* Kích thước icon 32px */
+    height: 32px; /* Chiều cao icon 32px */
+    object-fit: contain; /* Giữ tỷ lệ icon, không méo */
+    cursor: pointer; /* Hiển thị bàn tay khi hover */
+    transition: 0.3s ease; /* Hiệu ứng hover mềm mại */
+}
+
+/* Hover icon */
+.contact-box img:hover {
+    transform: scale(1.2); /* Phóng to icon 20% khi hover */
+}
